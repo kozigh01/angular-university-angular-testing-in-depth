@@ -13,7 +13,7 @@ export class TabsComponent {
 
   tabChanged = output<CourseCategory>();
 
-  activeTab = model<string>();
+  activeTab = model<CourseCategory>();
 
   selectTab(val: any) {
     this.activeTab.set(val);
