@@ -1,11 +1,10 @@
-import { describe, expect, it, vi } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { calculator } from './calculator';
-import { beforeEach } from 'node:test';
 
 const skipTest = true;
 const runSlowTests = process.env?.['RUN_SLOW_TESTS'] === 'true';
 
-describe.skip('Vitest Fundamentals', () => {
+describe('Vitest Fundamentals', () => {
   beforeEach(() => {
     // can also set this once in the vitest-base.config.ts
     vi.clearAllMocks();
